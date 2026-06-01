@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "salinity-risk-pipeline"
+version = "0.1.0"
+description = "Config-driven B1/B2 salinization risk pipeline."
+requires-python = ">=3.11"
+dependencies = [
+  "numpy>=2.0",
+  "pandas>=2.0",
+  "rasterio>=1.4",
+  "scipy>=1.10",
+]
+
+[project.scripts]
+salinity-risk = "salinity_risk.cli:main"
+salinity-annual = "salinity_risk.production.cli:main"
+salinity-map = "salinity_risk.mapping.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["salinity_risk*", "salinity_risk_ui*"]

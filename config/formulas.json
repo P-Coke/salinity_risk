@@ -1,0 +1,350 @@
+{
+  "groups": {
+    "B1": [
+      {
+        "full_name": "盐分指数 1",
+        "abbr": "SI1",
+        "expression": "sqrt(G * R)",
+        "required_bands": [
+          "G",
+          "R"
+        ],
+        "direction": "positive"
+      },
+      {
+        "full_name": "盐分指数 2",
+        "abbr": "SI2",
+        "expression": "sqrt(R + G)",
+        "required_bands": [
+          "R",
+          "G"
+        ],
+        "direction": "positive"
+      },
+      {
+        "full_name": "盐分指数 3",
+        "abbr": "SI3",
+        "expression": "sqrt(G^2 + R^2 + NIR^2)",
+        "required_bands": [
+          "G",
+          "R",
+          "NIR"
+        ],
+        "direction": "positive"
+      },
+      {
+        "full_name": "盐分指数 4",
+        "abbr": "SI4",
+        "expression": "sqrt(G^2 + R^2)",
+        "required_bands": [
+          "G",
+          "R"
+        ],
+        "direction": "positive"
+      },
+      {
+        "full_name": "盐分指数 5",
+        "abbr": "SI5",
+        "expression": "SWIR1 / NIR",
+        "required_bands": [
+          "SWIR1",
+          "NIR"
+        ],
+        "direction": "positive"
+      },
+      {
+        "full_name": "盐分指数 6",
+        "abbr": "SI6",
+        "expression": "B / R",
+        "required_bands": [
+          "B",
+          "R"
+        ],
+        "direction": "negative"
+      },
+      {
+        "full_name": "盐分指数 7",
+        "abbr": "SI7",
+        "expression": "(B - R) / (B + R)",
+        "required_bands": [
+          "B",
+          "R"
+        ],
+        "direction": "negative"
+      },
+      {
+        "full_name": "盐分指数 8",
+        "abbr": "SI8",
+        "expression": "(G * R) / B",
+        "required_bands": [
+          "G",
+          "R",
+          "B"
+        ],
+        "direction": "positive"
+      },
+      {
+        "full_name": "盐分指数 9",
+        "abbr": "SI9",
+        "expression": "(B * R) / G",
+        "required_bands": [
+          "B",
+          "R",
+          "G"
+        ],
+        "direction": "positive"
+      },
+      {
+        "full_name": "增强型土壤盐分指数",
+        "abbr": "ERSSI",
+        "expression": "G^2 / (B * SWIR1)",
+        "required_bands": [
+          "G",
+          "B",
+          "SWIR1"
+        ],
+        "direction": "positive"
+      },
+      {
+        "full_name": "盐分指数 10",
+        "abbr": "SI10",
+        "expression": "(NIR * R) / G",
+        "required_bands": [
+          "NIR",
+          "R",
+          "G"
+        ],
+        "direction": "positive"
+      },
+      {
+        "full_name": "盐分指数 11",
+        "abbr": "SI11",
+        "expression": "(SWIR1 - SWIR2) / (SWIR1 + SWIR2)",
+        "required_bands": [
+          "SWIR1",
+          "SWIR2"
+        ],
+        "direction": "negative"
+      },
+      {
+        "full_name": "盐分指数 12",
+        "abbr": "SI12",
+        "expression": "(G * R) / 2",
+        "required_bands": [
+          "G",
+          "R"
+        ],
+        "direction": "positive"
+      },
+      {
+        "full_name": "盐分指数 13",
+        "abbr": "SI13",
+        "expression": "(G + R + NIR) / 2",
+        "required_bands": [
+          "G",
+          "R",
+          "NIR"
+        ],
+        "direction": "positive"
+      },
+      {
+        "full_name": "盐度指数",
+        "abbr": "SI-T",
+        "expression": "(R / NIR) * 100",
+        "required_bands": [
+          "R",
+          "NIR"
+        ],
+        "direction": "positive"
+      },
+      {
+        "full_name": "土壤盐碱度指数 1",
+        "abbr": "SSSI-1",
+        "expression": "R - NIR",
+        "required_bands": [
+          "R",
+          "NIR"
+        ],
+        "direction": "positive"
+      },
+      {
+        "full_name": "土壤盐碱度指数 2",
+        "abbr": "SSSI-2",
+        "expression": "((R * NIR) - (NIR^2)) / R",
+        "required_bands": [
+          "R",
+          "NIR"
+        ],
+        "direction": "positive"
+      },
+      {
+        "full_name": "归一化盐分指数",
+        "abbr": "NDSI",
+        "expression": "(NIR - SWIR1) / (NIR + SWIR1)",
+        "required_bands": [
+          "NIR",
+          "SWIR1"
+        ],
+        "direction": "negative"
+      },
+      {
+        "full_name": "盐分比指数",
+        "abbr": "SAIO",
+        "expression": "(G - NIR) / (B + NIR)",
+        "required_bands": [
+          "G",
+          "NIR",
+          "B"
+        ],
+        "direction": "positive"
+      }
+    ],
+    "B2": [
+      {
+        "full_name": "黏土指数",
+        "abbr": "CLEX",
+        "expression": "SWIR1 / SWIR2",
+        "required_bands": [
+          "SWIR1",
+          "SWIR2"
+        ],
+        "direction": "negative"
+      },
+      {
+        "full_name": "石膏指数",
+        "abbr": "GYEX",
+        "expression": "(SWIR1 - NIR) / (SWIR2 + NIR)",
+        "required_bands": [
+          "SWIR1",
+          "NIR",
+          "SWIR2"
+        ],
+        "direction": "positive"
+      },
+      {
+        "full_name": "碳化指数",
+        "abbr": "CAEX",
+        "expression": "G / B",
+        "required_bands": [
+          "G",
+          "B"
+        ],
+        "direction": "negative"
+      },
+      {
+        "full_name": "亮度指数",
+        "abbr": "BI",
+        "expression": "sqrt(G^2 + B^2)",
+        "required_bands": [
+          "G",
+          "B"
+        ],
+        "direction": "positive"
+      }
+    ],
+    "B3": [
+      {
+        "full_name": "比值植被指数",
+        "abbr": "RVI",
+        "expression": "NIR / R",
+        "required_bands": [
+          "NIR",
+          "R"
+        ],
+        "direction": "positive"
+      },
+      {
+        "full_name": "差值植被指数",
+        "abbr": "DVI",
+        "expression": "NIR - R",
+        "required_bands": [
+          "NIR",
+          "R"
+        ],
+        "direction": "positive"
+      },
+      {
+        "full_name": "非线性植被指数",
+        "abbr": "NLI",
+        "expression": "(NIR^2 - R) / (NIR^2 + R)",
+        "required_bands": [
+          "NIR",
+          "R"
+        ],
+        "direction": "positive"
+      },
+      {
+        "full_name": "广义差值植被指数",
+        "abbr": "GDVI",
+        "expression": "(NIR^2 - R^2) / (NIR^2 + R^2)",
+        "required_bands": [
+          "NIR",
+          "R"
+        ],
+        "direction": "positive"
+      },
+      {
+        "full_name": "增强归一化差值植被指数",
+        "abbr": "ENDVI",
+        "expression": "(NIR + SWIR1 - R) / (NIR + SWIR2 + R)",
+        "required_bands": [
+          "NIR",
+          "SWIR1",
+          "SWIR2",
+          "R"
+        ],
+        "direction": "positive"
+      },
+      {
+        "full_name": "优化土壤调节植被指数",
+        "abbr": "OSAVI",
+        "expression": "(NIR - R) / (NIR + R + 0.16)",
+        "required_bands": [
+          "NIR",
+          "R"
+        ],
+        "direction": "positive"
+      },
+      {
+        "full_name": "归一化差值植被指数",
+        "abbr": "NDVI",
+        "expression": "(NIR - R) / (NIR + R)",
+        "required_bands": [
+          "NIR",
+          "R"
+        ],
+        "direction": "positive"
+      },
+      {
+        "full_name": "修正土壤调整植被指数",
+        "abbr": "MSAVI",
+        "expression": "((2 * NIR + 1) - sqrt((2 * NIR + 1)^2 - 8 * (NIR - R))) / 2",
+        "required_bands": [
+          "NIR",
+          "R"
+        ],
+        "direction": "positive"
+      },
+      {
+        "full_name": "红外百分植被指数",
+        "abbr": "IPVI",
+        "expression": "NIR / (NIR + R)",
+        "required_bands": [
+          "NIR",
+          "R"
+        ],
+        "direction": "positive"
+      },
+      {
+        "full_name": "全球植被水分指数",
+        "abbr": "GVMI",
+        "expression": "((NIR + 0.1) - (SWIR1 + 0.02)) / ((NIR + 0.1) + (SWIR1 + 0.02))",
+        "required_bands": [
+          "NIR",
+          "SWIR1"
+        ],
+        "direction": "positive"
+      }
+    ]
+  }
+}
